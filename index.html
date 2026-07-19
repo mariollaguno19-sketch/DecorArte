@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DecorArte | Diseño y Fabricación de Muebles a Medida — Guayaquil</title>
+<meta name="description" content="DecorArte diseña y fabrica muebles a medida e interiorismo residencial y comercial en Guayaquil. Cocinas, closets, muebles de TV, bares y espacios corporativos con acabados de alta gama.">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "DecorArte",
+  "image": "",
+  "description": "Fabricación de muebles a medida e interiorismo residencial y comercial en Guayaquil, Ecuador.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+  },
+  "areaServed": "Guayaquil, Ecuador",
+  "sameAs": ["https://instagram.com/decorarte_line"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,900;1,500;1,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+
+<style>
+  /* ============ RESET & BASE ============ */
+  *,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  img,svg{ display:block; max-width:100%; }
+  button,input,textarea,select{ font-family:inherit; color:inherit; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; }
+
+  :root{
+    --carbon-0:#0f0d0a;
+    --carbon-1:#1a1712;
+    --carbon-2:#211d17;
+    --carbon-3:#2a251c;
+    --carbon-4:#332c21;
+    --cream:#f4efe3;
+    --cream-dim:#cdc4b0;
+    --gold:#c8a06b;
+    --gold-soft:#ddc396;
+    --gold-deep:#9c7a49;
+    --muted:#9a8f7a;
+    --line:rgba(244,239,227,0.08);
+
+    --shadow-out: 16px 16px 34px rgba(0,0,0,0.55), -12px -12px 26px rgba(255,255,255,0.025);
+    --shadow-out-sm: 8px 8px 18px rgba(0,0,0,0.5), -6px -6px 14px rgba(255,255,255,0.02);
+    --shadow-in: inset 7px 7px 14px rgba(0,0,0,0.55), inset -5px -5px 12px rgba(255,255,255,0.02);
+    --shadow-gold: 0 10px 30px -8px rgba(200,160,107,0.35);
+
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Nunito Sans', -apple-system, sans-serif;
+  }
+
+  body{
+    background:var(--carbon-0);
+    color:var(--cream);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  .wrap{ max-width:1320px; margin:0 auto; padding:0 24px; }
+  section{ position:relative; }
+
+  h1,h2,h3,h4{ font-family:var(--serif); font-weight:600; letter-spacing:-0.01em; }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-size:12.5px; letter-spacing:0.22em; text-transform:uppercase;
+    color:var(--gold-soft); font-weight:700; margin-bottom:18px;
+  }
+  .eyebrow::before{ content:''; width:28px; height:1px; background:var(--gold); }
+
+  .section-head{ max-width:640px; margin-bottom:56px; }
+  .section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+  .section-head h2{ font-size:clamp(2rem,4vw,3rem); line-height:1.12; }
+  .section-head p{ color:var(--cream-dim); margin-top:16px; font-size:1.05rem; max-width:52ch; }
+  .section-head.center p{ margin-left:auto; margin-right:auto; }
+
+  /* ============ CLAY PRIMITIVES ============ */
+  .clay{
+    background:var(--carbon-2);
+    border-radius:28px;
+    box-shadow:var(--shadow-out);
+    border:1px solid rgba(244,239,227,0.04);
+  }
+  .clay-in{
+    background:var(--carbon-1);
+    border-radius:22px;
+    box-shadow:var(--shadow-in);
+  }
+
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:16px 30px;
+    border-radius:999px;
+    font-family:var(--sans); font-weight:700; font-size:0.95rem;
+    letter-spacing:0.01em;
+    cursor:pointer; border:none;
+    transition:transform .35s cubic-bezier(.2,.9,.3,1), box-shadow .35s ease;
+    white-space:nowrap;
+  }
+  .btn:active{ transform:translateY(2px) scale(0.98); }
+  .btn-gold{
+    background:linear-gradient(155deg,var(--gold-soft),var(--gold-deep));
+    color:#20180e;
+    box-shadow:var(--shadow-gold), 4px 4px 12px rgba(0,0,0,0.4);
+  }
+  .btn-gold:hover{ transform:translateY(-2px); box-shadow:0 14px 34px -8px rgba(200,160,107,0.5), 4px 4px 12px rgba(0,0,0,0.4); }
+  .btn-ghost{
+    background:var(--carbon-2);
+    color:var(--cream);
+    box-shadow:var(--shadow-out-sm);
+  }
+  .btn-ghost:hover{ box-shadow:var(--shadow-in); }
+  .btn-sm{ padding:12px 22px; font-size:0.85rem; }
+
+  .icon-badge{
+    width:56px; height:56px; border-radius:18px;
+    display:flex; align-items:center; justify-content:center;
+    background:var(--carbon-3); box-shadow:var(--shadow-out-sm);
+    color:var(--gold-soft); flex-shrink:0;
+  }
+  .icon-badge svg{ width:26px; height:26px; }
+
+  /* ============ HEADER ============ */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    padding:20px 0;
+    transition:background .4s ease, padding .4s ease, box-shadow .4s ease;
+  }
+  header.scrolled{
+    background:rgba(15,13,10,0.85);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    padding:12px 0;
+    box-shadow:0 8px 30px rgba(0,0,0,0.35);
+    border-bottom:1px solid var(--line);
+  }
+  header .wrap{ display:flex; align-items:center; justify-content:space-between; gap:24px; }
+
+  .logo{ font-family:var(--serif); font-size:1.5rem; letter-spacing:0.02em; display:flex; align-items:baseline; gap:2px; }
+  .logo .d{ font-style:italic; font-weight:700; color:var(--gold-soft); }
+  .logo .rest{ font-weight:600; color:var(--cream); }
+
+  nav.main-nav{ display:flex; align-items:center; gap:38px; }
+  nav.main-nav a{
+    font-size:0.92rem; font-weight:600; color:var(--cream-dim);
+    position:relative; transition:color .25s ease;
+  }
+  nav.main-nav a::after{
+    content:''; position:absolute; left:0; bottom:-6px; width:0; height:1px;
+    background:var(--gold); transition:width .3s ease;
+  }
+  nav.main-nav a:hover{ color:var(--cream); }
+  nav.main-nav a:hover::after{ width:100%; }
+
+  .header-actions{ display:flex; align-items:center; gap:18px; }
+  .burger{
+    display:none; width:46px; height:46px; border-radius:14px;
+    background:var(--carbon-2); box-shadow:var(--shadow-out-sm);
+    align-items:center; justify-content:center; cursor:pointer; border:none;
+  }
+  .burger span, .burger span::before, .burger span::after{
+    content:''; display:block; width:20px; height:2px; background:var(--cream);
+    position:relative; transition:transform .3s ease, opacity .3s ease;
+  }
+  .burger span::before{ position:absolute; top:-7px; }
+  .burger span::after{ position:absolute; top:7px; }
+  .burger.active span{ background:transparent; }
+  .burger.active span::before{ transform:rotate(45deg) translate(-5px,-5px); top:0; }
+  .burger.active span::after{ transform:rotate(-45deg) translate(-5px,5px); top:0; }
+
+  .mobile-nav{
+    position:fixed; inset:0; top:0; z-index:99;
+    background:var(--carbon-0);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:32px;
+    transform:translateY(-100%); transition:transform .5s cubic-bezier(.2,.9,.3,1);
+  }
+  .mobile-nav.active{ transform:translateY(0); }
+  .mobile-nav a{ font-family:var(--serif); font-size:1.8rem; color:var(--cream); }
+
+  /* ============ HERO ============ */
+  .hero{
+    min-height:100dvh;
+    display:flex; align-items:center;
+    padding-top:120px; padding-bottom:80px;
+    background:
+      radial-gradient(ellipse 900px 500px at 85% 10%, rgba(200,160,107,0.09), transparent 60%),
+      var(--carbon-0);
+  }
+  .hero .wrap{
+    display:grid; grid-template-columns:1.05fr 0.95fr; gap:64px; align-items:center;
+  }
+  .hero-copy .eyebrow{ margin-bottom:22px; }
+  .hero-copy h1{
+    font-size:clamp(2.4rem,5vw,4rem); line-height:1.06; letter-spacing:-0.02em;
+    max-width:14ch;
+  }
+  .hero-copy h1 em{ font-style:italic; color:var(--gold-soft); }
+  .hero-copy p{ margin-top:26px; color:var(--cream-dim); max-width:46ch; font-size:1.08rem; }
+  .hero-actions{ margin-top:38px; display:flex; gap:16px; flex-wrap:wrap; align-items:center; }
+  .hero-link-secondary{ font-weight:700; font-size:0.92rem; display:inline-flex; align-items:center; gap:8px; color:var(--cream-dim); }
+  .hero-link-secondary svg{ width:16px; height:16px; transition:transform .3s ease; }
+  .hero-link-secondary:hover svg{ transform:translateX(4px); }
+
+  .hero-stats{ display:flex; gap:36px; margin-top:52px; }
+  .hero-stats div strong{ font-family:var(--serif); font-size:1.7rem; color:var(--gold-soft); display:block; }
+  .hero-stats div span{ font-size:0.82rem; color:var(--muted); }
+
+  .hero-visual{ position:relative; aspect-ratio:4/5; }
+  .hero-panel{
+    position:absolute; inset:0;
+    border-radius:36px;
+    background:
+      linear-gradient(160deg, var(--carbon-3), var(--carbon-1) 60%),
+      repeating-linear-gradient(100deg, rgba(200,160,107,0.05) 0 2px, transparent 2px 26px);
+    box-shadow:var(--shadow-out);
+    overflow:hidden;
+  }
+  .hero-panel::before{
+    content:''; position:absolute; inset:0;
+    background:radial-gradient(circle at 30% 20%, rgba(244,239,227,0.05), transparent 45%);
+  }
+  .hero-panel-frame{
+    position:absolute; left:8%; right:8%; bottom:8%; top:32%;
+    border:1px solid rgba(200,160,107,0.25);
+    border-radius:22px;
+  }
+  .hero-panel-tag{
+    position:absolute; left:24px; bottom:24px;
+    background:rgba(15,13,10,0.65); backdrop-filter:blur(8px);
+    padding:12px 18px; border-radius:14px; border:1px solid var(--line);
+  }
+  .hero-panel-tag strong{ font-family:var(--serif); font-size:0.95rem; display:block; color:var(--cream); }
+  .hero-panel-tag span{ font-size:0.75rem; color:var(--gold-soft); }
+  .hero-floating{
+    position:absolute; top:-20px; right:-20px;
+    width:120px; height:120px; border-radius:24px;
+    background:var(--carbon-2); box-shadow:var(--shadow-out-sm);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;
+    animation:float 6s ease-in-out infinite;
+  }
+  .hero-floating strong{ font-family:var(--serif); font-size:1.3rem; color:var(--gold-soft); }
+  .hero-floating span{ font-size:0.68rem; text-align:center; color:var(--muted); line-height:1.3; padding:0 10px; }
+  @keyframes float{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-14px);} }
+
+  /* ============ SERVICIOS ============ */
+  .servicios{ padding:120px 0; }
+  .serv-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:26px; }
+  .serv-card{
+    padding:36px 30px; display:flex; flex-direction:column; gap:20px;
+    transition:transform .4s cubic-bezier(.2,.9,.3,1), box-shadow .4s ease;
+  }
+  .serv-card:hover{ transform:translateY(-6px); box-shadow:24px 24px 44px rgba(0,0,0,0.6), -14px -14px 30px rgba(255,255,255,0.03); }
+  .serv-card h3{ font-size:1.3rem; }
+  .serv-card p{ color:var(--cream-dim); font-size:0.95rem; }
+
+  /* ============ PORTAFOLIO ============ */
+  .portafolio{ padding:120px 0; background:var(--carbon-1); }
+  .port-tabs{ display:flex; gap:14px; margin-bottom:44px; flex-wrap:wrap; }
+  .port-tab{
+    padding:14px 26px; border-radius:999px; font-weight:700; font-size:0.9rem;
+    background:var(--carbon-2); box-shadow:var(--shadow-out-sm); cursor:pointer; border:none; color:var(--cream-dim);
+    transition:all .35s ease;
+  }
+  .port-tab.active{ background:linear-gradient(155deg,var(--gold-soft),var(--gold-deep)); color:#20180e; box-shadow:var(--shadow-gold); }
+
+  .port-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:22px;
+    grid-auto-flow:dense;
+  }
+  .port-item{
+    position:relative; border-radius:24px; overflow:hidden; cursor:pointer;
+    aspect-ratio:4/3; box-shadow:var(--shadow-out-sm);
+    transition:transform .4s cubic-bezier(.2,.9,.3,1);
+  }
+  .port-item.tall{ aspect-ratio:4/5.4; grid-row:span 2; }
+  .port-item:hover{ transform:translateY(-4px); }
+  .port-thumb{
+    position:absolute; inset:0;
+    background:var(--g);
+  }
+  .port-thumb::after{
+    content:''; position:absolute; inset:0;
+    background:repeating-linear-gradient(115deg, rgba(255,255,255,0.035) 0 3px, transparent 3px 30px);
+  }
+  .port-overlay{
+    position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-end;
+    padding:22px; background:linear-gradient(0deg, rgba(15,13,10,0.9), transparent 65%);
+    opacity:0; transform:translateY(8px);
+    transition:opacity .35s ease, transform .35s ease;
+  }
+  .port-item:hover .port-overlay{ opacity:1; transform:translateY(0); }
+  .port-overlay .cat{ font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold-soft); font-weight:700; margin-bottom:6px; }
+  .port-overlay h4{ font-size:1.15rem; color:var(--cream); }
+  .port-note{ position:absolute; top:16px; right:16px; font-size:0.65rem; color:rgba(244,239,227,0.35); font-weight:700; letter-spacing:0.05em; }
+
+  .port-cta{ text-align:center; margin-top:52px; }
+
+  /* Lightbox */
+  .lightbox{
+    position:fixed; inset:0; z-index:200; background:rgba(15,13,10,0.92);
+    backdrop-filter:blur(10px);
+    display:flex; align-items:center; justify-content:center;
+    opacity:0; pointer-events:none; transition:opacity .35s ease; padding:24px;
+  }
+  .lightbox.active{ opacity:1; pointer-events:auto; }
+  .lightbox-box{ width:min(720px,92vw); border-radius:28px; overflow:hidden; box-shadow:var(--shadow-out); }
+  .lightbox-img{ aspect-ratio:4/3; }
+  .lightbox-info{ padding:26px 30px; background:var(--carbon-2); }
+  .lightbox-info .cat{ font-size:0.72rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold-soft); font-weight:700; }
+  .lightbox-info h4{ font-family:var(--serif); font-size:1.4rem; margin-top:8px; }
+  .lightbox-close{
+    position:absolute; top:26px; right:26px; width:46px; height:46px; border-radius:14px;
+    background:var(--carbon-2); box-shadow:var(--shadow-out-sm); display:flex; align-items:center; justify-content:center;
+    cursor:pointer; border:none; color:var(--cream);
+  }
+
+  /* ============ PROCESO ============ */
+  .proceso{ padding:120px 0; }
+  .proc-track{ position:relative; display:grid; grid-template-columns:repeat(4,1fr); gap:26px; }
+  .proc-track::before{
+    content:''; position:absolute; top:34px; left:6%; right:6%; height:1px;
+    background:linear-gradient(90deg, transparent, var(--gold) 15%, var(--gold) 85%, transparent);
+    opacity:0.35;
+  }
+  .proc-step{ text-align:center; opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; }
+  .proc-step.in{ opacity:1; transform:translateY(0); }
+  .proc-num{
+    width:68px; height:68px; border-radius:20px; margin:0 auto 24px;
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--serif); font-size:1.5rem; color:var(--gold-soft);
+    background:var(--carbon-2); box-shadow:var(--shadow-out-sm); position:relative; z-index:2;
+  }
+  .proc-step h4{ font-size:1.1rem; margin-bottom:10px; }
+  .proc-step p{ color:var(--cream-dim); font-size:0.9rem; max-width:26ch; margin:0 auto; }
+
+  /* ============ POR QUE ELEGIR ============ */
+  .porque{ padding:120px 0; background:var(--carbon-1); }
+  .porque .wrap{ display:grid; grid-template-columns:0.85fr 1.15fr; gap:60px; align-items:start; }
+  .porque-visual{ position:sticky; top:120px; }
+  .porque-visual .clay{ padding:44px; }
+  .porque-visual h3{ font-size:1.8rem; line-height:1.25; }
+  .porque-visual .stat-row{ display:flex; gap:30px; margin-top:32px; flex-wrap:wrap; }
+  .porque-visual .stat-row div strong{ display:block; font-family:var(--serif); color:var(--gold-soft); font-size:1.6rem; }
+  .porque-visual .stat-row div span{ font-size:0.78rem; color:var(--muted); }
+
+  .porque-list{ display:flex; flex-direction:column; gap:20px; }
+  .porque-item{ display:flex; gap:22px; padding:28px; align-items:flex-start; }
+  .porque-item h4{ font-size:1.1rem; margin-bottom:8px; }
+  .porque-item p{ color:var(--cream-dim); font-size:0.94rem; }
+
+  /* ============ TESTIMONIOS ============ */
+  .testi{ padding:120px 0; }
+  .testi-slider{ position:relative; max-width:760px; margin:0 auto; }
+  .testi-slide{
+    display:none; padding:52px 56px; text-align:center;
+  }
+  .testi-slide.active{ display:block; animation:fadeUp .6s ease; }
+  @keyframes fadeUp{ from{ opacity:0; transform:translateY(14px);} to{ opacity:1; transform:translateY(0);} }
+  .testi-slide .quote-mark{ font-family:var(--serif); font-size:3.2rem; color:var(--gold-soft); line-height:1; opacity:0.7; }
+  .testi-slide p{ font-size:1.15rem; font-family:var(--serif); font-style:italic; line-height:1.6; margin:18px 0 28px; color:var(--cream); }
+  .testi-author strong{ display:block; font-size:0.95rem; }
+  .testi-author span{ font-size:0.8rem; color:var(--muted); }
+  .testi-dots{ display:flex; justify-content:center; gap:10px; margin-top:32px; }
+  .testi-dot{ width:9px; height:9px; border-radius:50%; background:var(--carbon-3); cursor:pointer; border:none; box-shadow:var(--shadow-out-sm); transition:all .3s ease; }
+  .testi-dot.active{ background:var(--gold-soft); width:26px; border-radius:6px; }
+  .testi-badge{ text-align:center; font-size:0.72rem; color:var(--muted); margin-top:18px; letter-spacing:0.05em; }
+
+  /* ============ UBICACION ============ */
+  .ubicacion{ padding:120px 0; background:var(--carbon-1); }
+  .ubi-grid{ display:grid; grid-template-columns:0.9fr 1.1fr; gap:40px; align-items:center; }
+  .ubi-map{ border-radius:28px; overflow:hidden; box-shadow:var(--shadow-out); aspect-ratio:4/3; }
+  .ubi-map iframe{ width:100%; height:100%; border:0; filter:grayscale(0.4) contrast(1.05); }
+  .ubi-copy .clay{ padding:40px; }
+  .ubi-copy h3{ font-size:1.6rem; margin-bottom:16px; }
+  .ubi-copy p{ color:var(--cream-dim); margin-bottom:10px; }
+  .ubi-tags{ display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; }
+  .ubi-tags span{ padding:8px 16px; border-radius:999px; background:var(--carbon-3); box-shadow:var(--shadow-out-sm); font-size:0.8rem; color:var(--gold-soft); font-weight:600; }
+
+  /* ============ CONTACTO ============ */
+  .contacto{ padding:120px 0; }
+  .cont-grid{ display:grid; grid-template-columns:0.9fr 1.1fr; gap:50px; }
+  .cont-info .clay{ padding:44px; height:100%; }
+  .cont-info h3{ font-size:1.7rem; margin-bottom:18px; }
+  .cont-info p{ color:var(--cream-dim); margin-bottom:32px; }
+  .cont-channel{ display:flex; align-items:center; gap:16px; padding:16px 0; border-top:1px solid var(--line); }
+  .cont-channel:first-of-type{ border-top:none; }
+  .cont-channel div strong{ display:block; font-size:0.95rem; }
+  .cont-channel div span{ font-size:0.82rem; color:var(--muted); }
+
+  .cont-form{ padding:44px; }
+  .form-row{ display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px; }
+  .field{ display:flex; flex-direction:column; gap:8px; }
+  .field.full{ grid-column:1/-1; }
+  .field label{ font-size:0.82rem; font-weight:700; color:var(--cream-dim); }
+  .field input, .field select, .field textarea{
+    background:var(--carbon-1); border:1px solid transparent; border-radius:14px;
+    padding:14px 16px; font-size:0.95rem; color:var(--cream);
+    box-shadow:var(--shadow-in);
+    transition:border-color .3s ease;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:none; border-color:var(--gold-deep);
+  }
+  .field .error{ font-size:0.75rem; color:#d98c78; min-height:16px; }
+  .field textarea{ resize:vertical; min-height:110px; }
+  .form-submit{ width:100%; justify-content:center; margin-top:8px; }
+  .form-success{
+    display:none; align-items:center; gap:14px; padding:20px 24px; border-radius:18px;
+    background:var(--carbon-1); box-shadow:var(--shadow-in); margin-top:20px;
+  }
+  .form-success.active{ display:flex; animation:fadeUp .5s ease; }
+  .form-success svg{ width:24px; height:24px; color:var(--gold-soft); flex-shrink:0; }
+  .form-success p{ font-size:0.88rem; color:var(--cream-dim); }
+
+  /* ============ CTA FINAL ============ */
+  .cta-final{ padding:100px 0; text-align:center; }
+  .cta-final .clay{ padding:70px 40px; max-width:820px; margin:0 auto; }
+  .cta-final h2{ font-size:clamp(1.8rem,4vw,2.6rem); margin-bottom:20px; }
+  .cta-final p{ color:var(--cream-dim); max-width:44ch; margin:0 auto 34px; }
+
+  /* ============ FOOTER ============ */
+  footer{ padding:64px 0 34px; border-top:1px solid var(--line); }
+  .foot-grid{ display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px; margin-bottom:48px; }
+  .foot-brand p{ color:var(--muted); font-size:0.9rem; margin-top:16px; max-width:32ch; }
+  .foot-social{ display:flex; gap:12px; margin-top:22px; }
+  .foot-social a{
+    width:42px; height:42px; border-radius:13px; background:var(--carbon-2); box-shadow:var(--shadow-out-sm);
+    display:flex; align-items:center; justify-content:center; color:var(--gold-soft);
+    transition:transform .3s ease;
+  }
+  .foot-social a:hover{ transform:translateY(-3px); }
+  .foot-col h5{ font-size:0.8rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--muted); margin-bottom:18px; }
+  .foot-col a, .foot-col li{ display:block; color:var(--cream-dim); font-size:0.92rem; margin-bottom:12px; }
+  .foot-col a:hover{ color:var(--gold-soft); }
+  .foot-bottom{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-top:28px; border-top:1px solid var(--line); font-size:0.8rem; color:var(--muted); }
+
+  /* ============ REVEAL ============ */
+  .reveal{ opacity:0; transform:translateY(28px); transition:opacity .8s cubic-bezier(.2,.9,.3,1), transform .8s cubic-bezier(.2,.9,.3,1); }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width:980px){
+    nav.main-nav, .header-actions .btn{ display:none; }
+    .burger{ display:flex; }
+    .hero .wrap{ grid-template-columns:1fr; }
+    .hero-visual{ order:-1; aspect-ratio:16/10; }
+    .serv-grid{ grid-template-columns:repeat(2,1fr); }
+    .port-grid{ grid-template-columns:repeat(2,1fr); }
+    .proc-track{ grid-template-columns:repeat(2,1fr); row-gap:50px; }
+    .proc-track::before{ display:none; }
+    .porque .wrap{ grid-template-columns:1fr; }
+    .porque-visual{ position:static; }
+    .ubi-grid{ grid-template-columns:1fr; }
+    .cont-grid{ grid-template-columns:1fr; }
+    .foot-grid{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:640px){
+    .wrap{ padding:0 20px; }
+    .serv-grid, .port-grid{ grid-template-columns:1fr; }
+    .port-item.tall{ grid-row:auto; }
+    .proc-track{ grid-template-columns:1fr; }
+    .form-row{ grid-template-columns:1fr; }
+    .foot-grid{ grid-template-columns:1fr; }
+    .testi-slide{ padding:36px 24px; }
+    .hero-floating{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader">
+  <div class="wrap">
+    <a href="#inicio" class="logo"><span class="d">D</span><span class="rest">ecorArte</span></a>
+    <nav class="main-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#residencial">Residencial</a>
+      <a href="#comercial">Comercial</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-gold btn-sm" id="ctaHeader" href="#contacto">Solicita tu cotización</a>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#inicio">Inicio</a>
+  <a href="#portafolio">Portafolio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#residencial">Residencial</a>
+  <a href="#comercial">Comercial</a>
+  <a href="#contacto">Contacto</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">Diseño &amp; Fabricación a Medida — Guayaquil</div>
+      <h1>Espacios que <em>proyectan éxito</em>, construidos a tu medida</h1>
+      <p>Diseñamos y fabricamos muebles a medida e interiorismo para hogares y empresas. Cocinas, closets, bares y espacios corporativos con acabados que se notan en cada detalle.</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn btn-gold" id="ctaHero">Cotiza tu proyecto</a>
+        <a href="#portafolio" class="hero-link-secondary">
+          Ver portafolio
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>+2.700</strong><span>Seguidores en Instagram</span></div>
+        <div><strong>100%</strong><span>Proyectos a medida</span></div>
+        <div><strong>Res. &amp; Com.</strong><span>Doble experiencia</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-panel">
+        <div class="hero-panel-frame"></div>
+        <div class="hero-panel-tag">
+          <strong>Sala de reuniones ejecutiva</strong>
+          <span>Proyecto Comercial — Guayaquil</span>
+        </div>
+      </div>
+      <div class="hero-floating">
+        <strong>10+</strong>
+        <span>Líneas de servicio integradas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section class="servicios" id="servicios">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Servicios</div>
+      <h2>Una sola marca para todo tu espacio</h2>
+      <p>Desde una cocina a medida hasta la ejecución completa de un espacio corporativo, cada línea de servicio se diseña y fabrica bajo el mismo estándar de acabado.</p>
+    </div>
+    <div class="serv-grid">
+
+      <div class="clay serv-card reveal">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 10h16M4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9M4 10l2-6h12l2 6M9 20v-6h6v6"/></svg>
+        </div>
+        <h3>Cocinas a medida</h3>
+        <p>Diseño funcional y estético adaptado a tu espacio real, con materiales y herrajes de alta durabilidad.</p>
+      </div>
+
+      <div class="clay serv-card reveal">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 9h6M4 15h6M14 9h6M14 15h6"/></svg>
+        </div>
+        <h3>Closets</h3>
+        <p>Organización a la medida de tu vestidor, optimizando cada centímetro con un diseño que perdura.</p>
+      </div>
+
+      <div class="clay serv-card reveal">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
+        </div>
+        <h3>Muebles de TV</h3>
+        <p>Piezas centrales para tu sala, integradas con iluminación y almacenamiento pensado para el detalle.</p>
+      </div>
+
+      <div class="clay serv-card reveal">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 21V9l7-6 7 6v12M9 21v-6h6v6"/></svg>
+        </div>
+        <h3>Bares y muebles de bar</h3>
+        <p>Espacios de entretenimiento con carácter propio, pensados para recibir y para durar.</p>
+      </div>
+
+      <div class="clay serv-card reveal">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l6-4 6 4v14M9 21v-5h6v5"/></svg>
+        </div>
+        <h3>Remodelaciones</h3>
+        <p>Renovamos espacios residenciales y comerciales de principio a fin, sin sorpresas en el camino.</p>
+      </div>
+
+      <div class="clay serv-card reveal">
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="14" rx="1.5"/><path d="M8 7V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M8 13h8M8 17h5"/></svg>
+        </div>
+        <h3>Espacios corporativos</h3>
+        <p>Oficinas, salas de reuniones y recepciones que proyectan la seriedad de tu empresa.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTAFOLIO ============ -->
+<section class="portafolio" id="portafolio">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Portafolio</div>
+      <h2>Proyectos que hablan antes que nosotros</h2>
+      <p>Una muestra de nuestro trabajo residencial y comercial. Cada proyecto se cotiza y diseña de forma individual.</p>
+    </div>
+
+    <div class="port-tabs reveal">
+      <button class="port-tab active" data-filter="todos">Todos</button>
+      <button class="port-tab" data-filter="residencial">Residencial</button>
+      <button class="port-tab" data-filter="comercial">Comercial</button>
+    </div>
+
+    <div class="port-grid" id="portGrid">
+      <!-- data-note: reemplazar .port-thumb (background) por <img> con foto real del proyecto -->
+      <div class="port-item tall reveal" data-cat="residencial" data-title="Closet de lujo con iluminación LED" data-desc="Diseño de vestidor a medida con acabados en madera y detalles en dorado.">
+        <div class="port-thumb" style="--g: linear-gradient(155deg,#3a2f22,#1c1610)"></div>
+        <span class="port-note">Ref. 01</span>
+        <div class="port-overlay"><span class="cat">Residencial</span><h4>Closet de lujo — Iluminación LED</h4></div>
+      </div>
+      <div class="port-item reveal" data-cat="comercial" data-title="Sala de reuniones corporativa" data-desc="Revestimiento en madera y mármol para una sala ejecutiva de alto impacto.">
+        <div class="port-thumb" style="--g: linear-gradient(155deg,#2b2a28,#151412)"></div>
+        <span class="port-note">Ref. 02</span>
+        <div class="port-overlay"><span class="cat">Comercial</span><h4>Sala de Reuniones Ejecutiva</h4></div>
+      </div>
+      <div class="port-item reveal" data-cat="residencial" data-title="Dormitorio juvenil" data-desc="Diseño de dormitorio con iluminación indirecta y mobiliario integrado.">
+        <div class="port-thumb" style="--g: linear-gradient(155deg,#33291d,#171310)"></div>
+        <span class="port-note">Ref. 03</span>
+        <div class="port-overlay"><span class="cat">Residencial</span><h4>Dormitorio Juvenil — Luz Indirecta</h4></div>
+      </div>
+      <div class="port-item reveal" data-cat="comercial" data-title="Recepción corporativa" data-desc="Área de recepción con mueble a medida y branding integrado.">
+        <div class="port-thumb" style="--g: linear-gradient(155deg,#2e2c27,#141312)"></div>
+        <span class="port-note">Ref. 04</span>
+        <div class="port-overlay"><span class="cat">Comercial</span><h4>Recepción Corporativa</h4></div>
+      </div>
+      <div class="port-item tall reveal" data-cat="comercial" data-title="Oficina ejecutiva" data-desc="Espacio de oficina con revestimientos sobrios y mobiliario funcional a medida.">
+        <div class="port-thumb" style="--g: linear-gradient(155deg,#2a281f,#131210)"></div>
+        <span class="port-note">Ref. 05</span>
+        <div class="port-overlay"><span class="cat">Comercial</span><h4>Oficina Ejecutiva</h4></div>
+      </div>
+      <div class="port-item reveal" data-cat="residencial" data-title="Cocina a medida" data-desc="Cocina integral con isla central y acabados de alta gama.">
+        <div class="port-thumb" style="--g: linear-gradient(155deg,#362b1f,#181310)"></div>
+        <span class="port-note">Ref. 06</span>
+        <div class="port-overlay"><span class="cat">Residencial</span><h4>Cocina a Medida — Isla Central</h4></div>
+      </div>
+      <div class="port-item reveal" data-cat="residencial" data-title="Bar residencial" data-desc="Mueble de bar a medida para espacio social en vivienda.">
+        <div class="port-thumb" style="--g: linear-gradient(155deg,#302620,#151110)"></div>
+        <span class="port-note">Ref. 07</span>
+        <div class="port-overlay"><span class="cat">Residencial</span><h4>Bar Residencial</h4></div>
+      </div>
+    </div>
+
+    <div class="port-cta reveal">
+      <a href="https://instagram.com/decorarte_line" target="_blank" rel="noopener" class="btn btn-ghost">Ver más en Instagram @decorarte_line</a>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <div class="lightbox-box clay">
+    <div class="lightbox-img" id="lightboxImg" style="background:linear-gradient(155deg,#2b2a28,#151412)"></div>
+    <div class="lightbox-info">
+      <span class="cat" id="lightboxCat">Categoría</span>
+      <h4 id="lightboxTitle">Nombre del proyecto</h4>
+      <p style="color:var(--cream-dim); font-size:0.9rem; margin-top:10px;" id="lightboxDesc">Descripción del proyecto.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PROCESO ============ -->
+<section class="proceso" id="proceso">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow">Cómo trabajamos</div>
+      <h2>De la idea a la instalación, sin improvisar</h2>
+    </div>
+    <div class="proc-track">
+      <div class="proc-step">
+        <div class="proc-num">01</div>
+        <h4>Consulta y medición</h4>
+        <p>Visitamos tu espacio, entendemos tu necesidad real y tomamos medidas exactas.</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">02</div>
+        <h4>Diseño y propuesta</h4>
+        <p>Presentamos diseño, materiales y cotización antes de fabricar una sola pieza.</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">03</div>
+        <h4>Fabricación</h4>
+        <p>Producimos cada pieza a medida bajo control de calidad en cada etapa.</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">04</div>
+        <h4>Instalación y entrega</h4>
+        <p>Instalamos, revisamos contigo y entregamos un espacio listo para usar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POR QUE ELEGIR ============ -->
+<section class="porque">
+  <div class="wrap">
+    <div class="porque-visual reveal">
+      <div class="clay">
+        <div class="eyebrow">Por qué DecorArte</div>
+        <h3>La confianza se construye con resultados, no con promesas.</h3>
+        <div class="stat-row">
+          <div><strong>Res.</strong><span>Proyectos residenciales</span></div>
+          <div><strong>Com.</strong><span>Proyectos comerciales</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="porque-list">
+      <div class="clay porque-item reveal">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.5 6.5L21 9l-5 4.5L17.5 21 12 17l-5.5 4L8 13.5 3 9l6.5-.5z"/></svg></div>
+        <div><h4>Acabados de alta gama</h4><p>Materiales seleccionados y procesos de fabricación que se notan al tacto y a la vista.</p></div>
+      </div>
+      <div class="clay porque-item reveal">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><h4>Atención al detalle</h4><p>Cada proyecto se revisa pieza por pieza antes de considerarse terminado.</p></div>
+      </div>
+      <div class="clay porque-item reveal">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <div><h4>Cumplimiento de plazos</h4><p>Planificamos cada etapa para entregar en el tiempo acordado, sin excusas.</p></div>
+      </div>
+      <div class="clay porque-item reveal">
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V10l4-3 4 3v11M13 21V6l6-3v18"/></svg></div>
+        <div><h4>Experiencia dual</h4><p>Trabajamos con el mismo estándar tanto en hogares como en empresas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIOS ============ -->
+<section class="testi" id="residencial-comercial-testi">
+  <div class="wrap">
+    <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
+      <div class="eyebrow">Testimonios</div>
+      <h2>Lo que dicen quienes ya confiaron en nosotros</h2>
+    </div>
+    <div class="testi-slider clay">
+      <div class="testi-slide active">
+        <div class="quote-mark">“</div>
+        <p>El closet quedó exactamente como lo imaginamos, incluso mejor. La atención al detalle se nota desde el primer boceto.</p>
+        <div class="testi-author"><strong>Cliente Residencial</strong><span>Urdesa, Guayaquil</span></div>
+      </div>
+      <div class="testi-slide">
+        <div class="quote-mark">“</div>
+        <p>Renovaron nuestra sala de reuniones y el resultado proyecta exactamente la seriedad que buscábamos frente a nuestros clientes.</p>
+        <div class="testi-author"><strong>Cliente Corporativo</strong><span>Vía Samborondón</span></div>
+      </div>
+      <div class="testi-slide">
+        <div class="quote-mark">“</div>
+        <p>Cumplieron el plazo acordado y la cocina superó nuestras expectativas en acabados y funcionalidad.</p>
+        <div class="testi-author"><strong>Cliente Residencial</strong><span>Guayaquil</span></div>
+      </div>
+      <div class="testi-dots">
+        <button class="testi-dot active" data-i="0"></button>
+        <button class="testi-dot" data-i="1"></button>
+        <button class="testi-dot" data-i="2"></button>
+      </div>
+    </div>
+    <p class="testi-badge">Testimonios de ejemplo — reemplazar con reseñas reales del cliente antes de publicar.</p>
+  </div>
+</section>
+
+<!-- ============ UBICACION ============ -->
+<section class="ubicacion" id="ubicacion">
+  <div class="wrap ubi-grid">
+    <div class="ubi-copy reveal">
+      <div class="clay">
+        <div class="eyebrow">Cobertura</div>
+        <h3>Trabajamos en Guayaquil y alrededores</h3>
+        <p>Atendemos proyectos residenciales y comerciales en Guayaquil, Samborondón y sectores cercanos.</p>
+        <p>Coordinamos visita técnica antes de cualquier cotización final.</p>
+        <div class="ubi-tags">
+          <span>Guayaquil</span>
+          <span>Samborondón</span>
+          <span>Vía a la Costa</span>
+        </div>
+      </div>
+    </div>
+    <div class="ubi-map reveal">
+      <iframe src="https://www.google.com/maps?q=Guayaquil,Ecuador&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Cobertura DecorArte en Guayaquil"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="contacto" id="contacto">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Contacto</div>
+      <h2>Cuéntanos sobre tu proyecto</h2>
+      <p>Completa el formulario o escríbenos directo. Te respondemos con una propuesta a la medida de tu espacio.</p>
+    </div>
+    <div class="cont-grid">
+      <div class="cont-info reveal">
+        <div class="clay">
+          <h3>Hablemos de tu proyecto</h3>
+          <p>Cotizaciones sin costo. Cada proyecto se evalúa según su alcance real.</p>
+
+          <div class="cont-channel">
+            <div class="icon-badge">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1s-.7.9-.9 1.1-.3.2-.6.1a7.7 7.7 0 0 1-2.3-1.4 8.6 8.6 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.4a.5.5 0 0 0 0-.5c-.1-.1-.6-1.5-.8-2s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.6 1 2.8.1.1 1.8 2.8 4.4 3.9a15 15 0 0 0 1.5.5 3.6 3.6 0 0 0 1.6.1c.5-.1 1.7-.7 1.9-1.3s.2-1.2.2-1.3-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.1 8.1 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+            </div>
+            <div><strong>WhatsApp</strong><span id="waDisplay">Disponible próximamente</span></div>
+          </div>
+          <div class="cont-channel">
+            <div class="icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            </div>
+            <div><strong>Instagram</strong><span>@decorarte_line</span></div>
+          </div>
+          <div class="cont-channel">
+            <div class="icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div><strong>Cobertura</strong><span>Guayaquil y alrededores</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cont-form clay reveal">
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fName">Nombre completo</label>
+              <input type="text" id="fName" name="nombre" placeholder="Tu nombre">
+              <span class="error" id="errName"></span>
+            </div>
+            <div class="field">
+              <label for="fPhone">Teléfono</label>
+              <input type="tel" id="fPhone" name="telefono" placeholder="09XXXXXXXX">
+              <span class="error" id="errPhone"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field full">
+              <label for="fType">Tipo de proyecto</label>
+              <select id="fType" name="tipo">
+                <option value="">Selecciona una opción</option>
+                <option value="Cocina a medida">Cocina a medida</option>
+                <option value="Closet">Closet</option>
+                <option value="Mueble de TV">Mueble de TV</option>
+                <option value="Bar">Bar / mueble de bar</option>
+                <option value="Remodelación residencial">Remodelación residencial</option>
+                <option value="Espacio corporativo">Espacio corporativo</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field full">
+              <label for="fMsg">Cuéntanos sobre tu espacio</label>
+              <textarea id="fMsg" name="mensaje" placeholder="Ej: Necesito una cocina a medida de aprox. 4 metros lineales, en Samborondón."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold form-submit">Enviar solicitud</button>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            <p>Solicitud recibida. Te responderemos a la brevedad. También puedes escribirnos directo por WhatsApp con los mismos datos.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="cta-final">
+  <div class="wrap">
+    <div class="clay reveal">
+      <div class="eyebrow" style="justify-content:center;">Empecemos</div>
+      <h2>Tu espacio merece un diseño a su medida</h2>
+      <p>Solicita tu cotización sin costo y recibe una propuesta adaptada a tu proyecto residencial o comercial.</p>
+      <a href="#contacto" class="btn btn-gold">Solicita tu cotización</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#inicio" class="logo"><span class="d">D</span><span class="rest">ecorArte</span></a>
+        <p>Diseño y fabricación de muebles a medida e interiorismo residencial y comercial en Guayaquil, Ecuador.</p>
+        <div class="foot-social">
+          <a href="https://instagram.com/decorarte_line" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Navegación</h5>
+        <a href="#servicios">Servicios</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="foot-col">
+        <h5>Servicios</h5>
+        <a href="#servicios">Cocinas a medida</a>
+        <a href="#servicios">Closets</a>
+        <a href="#servicios">Espacios corporativos</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> DecorArte. Todos los derechos reservados.</span>
+      <span>Guayaquil, Ecuador</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // ============ CONFIGURACIÓN ============
+  // TODO Mario: reemplazar con el número real de WhatsApp del cliente antes de publicar (formato 593XXXXXXXXX, sin +)
+  const CONFIG = {
+    whatsappNumber: null, // ej: '593999999999'
+    instagram: 'https://instagram.com/decorarte_line'
+  };
+
+  function buildWhatsappLink(message){
+    if(!CONFIG.whatsappNumber){ return CONFIG.instagram; }
+    return `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  }
+
+  const waDisplay = document.getElementById('waDisplay');
+  if(CONFIG.whatsappNumber){ waDisplay.textContent = 'Escríbenos directo'; }
+
+  ['ctaHeader','ctaHero'].forEach(id=>{
+    const el = document.getElementById(id);
+    if(el && CONFIG.whatsappNumber){
+      el.href = buildWhatsappLink('Hola, quisiera cotizar un proyecto con DecorArte.');
+    }
+  });
+
+  // ============ HEADER SCROLL ============
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', ()=>{
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive:true });
+
+  // ============ MOBILE NAV ============
+  const burger = document.getElementById('burgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', ()=>{
+    burger.classList.toggle('active');
+    mobileNav.classList.toggle('active');
+  });
+  mobileNav.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      burger.classList.remove('active');
+      mobileNav.classList.remove('active');
+    });
+  });
+
+  // ============ REVEAL ON SCROLL ============
+  const revealEls = document.querySelectorAll('.reveal, .serv-card, .port-item, .porque-item');
+  revealEls.forEach(el=> el.classList.add('reveal'));
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold:0.15 });
+  revealEls.forEach(el=> io.observe(el));
+
+  // Proceso steps stagger
+  const procSteps = document.querySelectorAll('.proc-step');
+  const ioProc = new IntersectionObserver((entries)=>{
+    entries.forEach((entry, i)=>{
+      if(entry.isIntersecting){
+        setTimeout(()=> entry.target.classList.add('in'), i*120);
+        ioProc.unobserve(entry.target);
+      }
+    });
+  }, { threshold:0.2 });
+  procSteps.forEach(el=> ioProc.observe(el));
+
+  // ============ PORTAFOLIO FILTER ============
+  const tabs = document.querySelectorAll('.port-tab');
+  const items = document.querySelectorAll('.port-item');
+  tabs.forEach(tab=>{
+    tab.addEventListener('click', ()=>{
+      tabs.forEach(t=>t.classList.remove('active'));
+      tab.classList.add('active');
+      const filter = tab.dataset.filter;
+      items.forEach(item=>{
+        const show = filter === 'todos' || item.dataset.cat === filter;
+        item.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // ============ LIGHTBOX ============
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCat = document.getElementById('lightboxCat');
+  const lightboxTitle = document.getElementById('lightboxTitle');
+  const lightboxDesc = document.getElementById('lightboxDesc');
+  const lightboxClose = document.getElementById('lightboxClose');
+
+  items.forEach(item=>{
+    item.addEventListener('click', ()=>{
+      const thumb = item.querySelector('.port-thumb');
+      lightboxImg.style.background = getComputedStyle(thumb).getPropertyValue('--g') || thumb.style.getPropertyValue('--g');
+      lightboxCat.textContent = item.dataset.cat === 'comercial' ? 'Comercial' : 'Residencial';
+      lightboxTitle.textContent = item.dataset.title || '';
+      lightboxDesc.textContent = item.dataset.desc || '';
+      lightbox.classList.add('active');
+    });
+  });
+  lightboxClose.addEventListener('click', ()=> lightbox.classList.remove('active'));
+  lightbox.addEventListener('click', (e)=>{ if(e.target === lightbox) lightbox.classList.remove('active'); });
+  document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') lightbox.classList.remove('active'); });
+
+  // ============ TESTIMONIOS SLIDER ============
+  const slides = document.querySelectorAll('.testi-slide');
+  const dots = document.querySelectorAll('.testi-dot');
+  let current = 0;
+  let autoplay;
+
+  function goTo(i){
+    slides.forEach(s=>s.classList.remove('active'));
+    dots.forEach(d=>d.classList.remove('active'));
+    current = (i + slides.length) % slides.length;
+    slides[current].classList.add('active');
+    dots[current].classList.add('active');
+  }
+  dots.forEach(dot=>{
+    dot.addEventListener('click', ()=>{ goTo(parseInt(dot.dataset.i)); resetAutoplay(); });
+  });
+  function startAutoplay(){ autoplay = setInterval(()=> goTo(current+1), 6000); }
+  function resetAutoplay(){ clearInterval(autoplay); startAutoplay(); }
+  const sliderBox = document.querySelector('.testi-slider');
+  sliderBox.addEventListener('mouseenter', ()=> clearInterval(autoplay));
+  sliderBox.addEventListener('mouseleave', startAutoplay);
+  startAutoplay();
+
+  // ============ FORM ============
+  const form = document.getElementById('contactForm');
+  const formSuccess = document.getElementById('formSuccess');
+  form.addEventListener('submit', (e)=>{
+    e.preventDefault();
+    let valid = true;
+    const name = document.getElementById('fName');
+    const phone = document.getElementById('fPhone');
+    const errName = document.getElementById('errName');
+    const errPhone = document.getElementById('errPhone');
+    errName.textContent = ''; errPhone.textContent = '';
+
+    if(!name.value.trim()){ errName.textContent = 'Ingresa tu nombre.'; valid = false; }
+    if(!phone.value.trim() || phone.value.trim().length < 7){ errPhone.textContent = 'Ingresa un teléfono válido.'; valid = false; }
+    if(!valid) return;
+
+    const type = document.getElementById('fType').value;
+    const msg = document.getElementById('fMsg').value;
+    const waMessage = `Hola, soy ${name.value}. Quisiera cotizar: ${type || 'un proyecto'}. ${msg}`;
+
+    formSuccess.classList.add('active');
+    form.querySelector('.form-submit').style.display = 'none';
+
+    if(CONFIG.whatsappNumber){
+      setTimeout(()=>{ window.open(buildWhatsappLink(waMessage), '_blank'); }, 600);
+    }
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'PIXEL_ID_PENDIENTE');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+
+</body>
+</html>
